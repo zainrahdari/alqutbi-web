@@ -14,7 +14,7 @@ export default function MakkahHotels() {
     <>
       {/* Banner */}
       <div className="page-banner">
-        <Image src="/banner-makkah.jpg" alt="Masjid al-Haram, Makkah" fill priority />
+        <Image src="/banner-makkah.jpg" alt="Masjid al-Haram, Makkah" fill sizes="100vw" priority />
         <div className="page-banner-overlay" />
         <div className="page-banner-content">
           <div className="section-label" style={{ textAlign: 'center' }}>MAKKAH AL-MUKARRAMAH</div>

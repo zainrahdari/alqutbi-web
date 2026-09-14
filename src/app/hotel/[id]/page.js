@@ -1,6 +1,7 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { makkahHotels, madinahHotels } from '@/data/hotels';
-import { getHotelImage } from '@/components/HotelCard';
+import { getHotelImage } from '@/utils/hotelImage';
 import styles from './page.module.css';
 
 const allHotels = [
@@ -27,17 +28,7 @@ export default async function HotelDetail({ params }) {
   const hotel = allHotels.find(h => h.id === id);
 
   if (!hotel) {
-    return (
-      <section className={`${styles.page} section`}>
-        <div className="container">
-          <div className={styles.notFound}>
-            <h1 className={styles.notFoundTitle}>Hotel Not Found</h1>
-            <p className={styles.notFoundSub}>The hotel you are looking for does not exist.</p>
-            <Link href="/makkah-hotels" className="btn-primary">Browse Hotels</Link>
-          </div>
-        </div>
-      </section>
-    );
+    notFound();
   }
 
   const stars = '★'.repeat(hotel.stars);

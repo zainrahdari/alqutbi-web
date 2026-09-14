@@ -14,7 +14,7 @@ export default function MadinahHotels() {
     <>
       {/* Banner */}
       <div className="page-banner">
-        <Image src="/banner-madinah.jpg" alt="Masjid an-Nabawi, Madinah" fill priority />
+        <Image src="/banner-madinah.jpg" alt="Masjid an-Nabawi, Madinah" fill sizes="100vw" priority />
         <div className="page-banner-overlay" />
         <div className="page-banner-content">
           <div className="section-label" style={{ textAlign: 'center' }}>AL-MADINAH AL-MUNAWWARAH</div>

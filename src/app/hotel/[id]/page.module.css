@@ -1,4 +1,4 @@
-.page { background: #0A0A0A; min-height: 100vh; }
+.page { background: #0A0A0A; min-height: 100vh; padding-top: 70px; }
 .back {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 400;

@@ -5,6 +5,11 @@ import ScrollFadeIn from '@/components/ScrollFadeIn';
 import { makkahHotels, madinahHotels } from '@/data/hotels';
 import styles from './page.module.css';
 
+export const metadata = {
+  title: 'Al-Qutbi Travels | Premium Umrah Hotels in Makkah & Madinah',
+  description: 'Premium hotel access across the Holy Cities — curated for pilgrims, priced for agents. 60+ hotels in Makkah and Madinah.',
+};
+
 export default function Home() {
   const featured = [
     ...makkahHotels.slice(0, 3).map(h => ({ ...h, city: 'Makkah' })),
@@ -15,7 +20,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className={styles.hero}>
-        <Image src="/hero-bg.jpg" alt="Masjid al-Haram" fill className={styles.heroBg} priority />
+        <Image src="/hero-bg.jpg" alt="Masjid al-Haram" fill sizes="100vw" className={styles.heroBg} priority />
         <div className={styles.heroOverlay} />
         <div className={styles.heroContent}>
           <Image

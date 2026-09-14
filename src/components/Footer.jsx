@@ -39,11 +39,11 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <span className={styles.copy}>© 2025 Al-Qutbi Travels. Licensed Travel Agency, Pakistan.</span>
+          <span className={styles.copy}>© 2026 Al-Qutbi Travels. Licensed Travel Agency, Pakistan.</span>
           <div className={styles.socials}>
-            <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.socialIcon}><FaWhatsapp /></a>
-            <a href="#" className={styles.socialIcon}><FaInstagram /></a>
-            <a href="#" className={styles.socialIcon}><FaFacebook /></a>
+            <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="WhatsApp"><FaWhatsapp /></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="Instagram"><FaInstagram /></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="Facebook"><FaFacebook /></a>
           </div>
         </div>
       </div>
