@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { getHotelImage } from '@/utils/hotelImage';
+import { getHotelImage, getFallbackImage } from '@/utils/hotelImage';
 import styles from './HotelCard.module.css';
 
 export default function HotelCard({ hotel }) {
@@ -20,7 +20,10 @@ export default function HotelCard({ hotel }) {
             alt={hotel.name}
             className={styles.image}
             loading="lazy"
-            onError={(e) => { e.target.onerror = null; e.target.src = '/hotels/makkah-5a.jpg'; }}
+            onError={(e) => {
+              e.target.onerror = null;
+              e.target.src = getFallbackImage(hotel.id);
+            }}
           />
         </div>
         <div className={styles.body}>

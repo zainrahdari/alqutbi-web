@@ -6,8 +6,88 @@ import { makkahHotels, madinahHotels } from '@/data/hotels';
 import styles from './page.module.css';
 
 export const metadata = {
-  title: 'Al-Qutbi Travels | Premium Umrah Hotels in Makkah & Madinah',
-  description: 'Premium hotel access across the Holy Cities — curated for pilgrims, priced for agents. 60+ hotels in Makkah and Madinah.',
+  title: 'Al-Qutbi Travels | Umrah Packages & Hotels in Makkah & Madinah',
+  description:
+    'Licensed Umrah travel agency in Pakistan. Direct access to 60+ verified hotels near Masjid al-Haram in Makkah and Masjid an-Nabawi in Madinah at exclusive rates. 15-day & 21-day tailored Umrah packages.',
+  keywords: [
+    'Umrah packages 2026',
+    'Umrah packages Pakistan',
+    'Makkah hotels',
+    'Madinah hotels',
+    'hotels near Haram Makkah',
+    'hotels near Masjid Nabawi',
+    '5 star Umrah hotels',
+    'cheap Umrah packages',
+    'Al-Qutbi Travels',
+    'Umrah travel agency Pakistan',
+  ],
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'Al-Qutbi Travels | Sacred Stays & Premium Umrah Packages',
+    description:
+      'Direct access to 60+ verified luxury & economy hotels in Makkah and Madinah. Book your sacred journey with Pakistan’s trusted licensed agency.',
+    url: 'https://alqutbi.com',
+    images: [{ url: '/banner-makkah.jpg', width: 1200, height: 630, alt: 'Al-Qutbi Travels Umrah Packages' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Al-Qutbi Travels | Umrah Packages & Hotels in Makkah & Madinah',
+    description: 'Curated stays honoring the sanctity of your sacred journey. 60+ hotels across Makkah & Madinah.',
+    images: ['/banner-makkah.jpg'],
+  },
+};
+
+const jsonLdFaq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What services does Al-Qutbi Travels provide?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Al-Qutbi Travels is a licensed travel agency in Pakistan specializing in hotel accommodations across Makkah and Madinah, as well as complete 15-day and 21-day Umrah packages including flights, visa, transfers, and Ziyarat.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How close are the hotels to Masjid al-Haram and Masjid an-Nabawi?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Our portfolio features hotels located steps from the Harams, including iconic Abraj Al-Bait towers in Makkah and central Northern and Southern area properties in Madinah, ranging from 3-star economy to 5-star luxury.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How can I book a hotel or Umrah package with Al-Qutbi Travels?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'You can browse hotels directly on our website and click "Enquire" to chat instantly with our reservation specialists on WhatsApp (+92 346-8073895) for real-time room availability and best B2B rates.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you cater to sub-agents and group bookings?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, Al-Qutbi Travels provides direct sub-agent B2B rates for travel agents and large pilgrim groups across Pakistan and internationally.',
+      },
+    },
+  ],
+};
+
+const jsonLdWebSite = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Al-Qutbi Travels',
+  url: 'https://alqutbi.com',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: 'https://alqutbi.com/makkah-hotels?q={search_term_string}',
+    'query-input': 'required name=search_term_string',
+  },
 };
 
 export default function Home() {
@@ -18,14 +98,23 @@ export default function Home() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebSite) }}
+      />
+
       {/* Hero */}
       <section className={styles.hero}>
-        <Image src="/hero-bg.jpg" alt="Masjid al-Haram" fill sizes="100vw" className={styles.heroBg} priority />
+        <Image src="/hero-bg.jpg" alt="Masjid al-Haram, Holy Kaaba, Makkah" fill sizes="100vw" className={styles.heroBg} priority />
         <div className={styles.heroOverlay} />
         <div className={styles.heroContent}>
           <Image
             src="/logo.png"
-            alt="Al-Qutbi Travels"
+            alt="Al-Qutbi Travels & Tours"
             width={260}
             height={95}
             className={styles.heroLogo}
@@ -65,7 +154,7 @@ export default function Home() {
           <ScrollFadeIn>
             <div className={styles.featuredHeader}>
               <div className="section-label">CURATED SELECTION</div>
-              <h2 className="section-title">Featured Properties</h2>
+              <h2 className="section-title">Featured Properties in Makkah &amp; Madinah</h2>
             </div>
           </ScrollFadeIn>
           <div className={styles.featuredGrid}>
