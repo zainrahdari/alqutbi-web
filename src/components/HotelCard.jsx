@@ -9,7 +9,7 @@ export default function HotelCard({ hotel }) {
   const city = hotel.city || 'Makkah';
   const imageUrl = getHotelImage(hotel);
   const whatsappMsg = `Assalamu Alaikum, I am interested in ${hotel.name}. Please share availability and rates.`;
-  const whatsappUrl = `https://wa.me/923468073895?text=${encodeURIComponent(whatsappMsg)}`;
+  const whatsappUrl = `https://wa.me/923369442222?text=${encodeURIComponent(whatsappMsg)}`;
 
   return (
     <div className={styles.card}>

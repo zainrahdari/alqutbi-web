@@ -99,7 +99,7 @@ export default function Packages() {
                     ))}
                   </div>
                   <div className={styles.price}>{pkg.price}</div>
-                  <a href={`https://wa.me/923468073895?text=${encodeURIComponent(msg)}`} target="_blank" rel="noopener noreferrer" className="btn-primary">Enquire Now</a>
+                  <a href={`https://wa.me/923369442222?text=${encodeURIComponent(msg)}`} target="_blank" rel="noopener noreferrer" className="btn-primary">Enquire Now</a>
                 </div>
               );
             })}

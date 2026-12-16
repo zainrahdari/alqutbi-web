@@ -16,7 +16,7 @@ export default function ContactForm() {
         if (message && message.trim()) {
           text += ` ${message.trim()}`;
         }
-        window.location.href = `https://wa.me/923468073895?text=${encodeURIComponent(text)}`;
+        window.location.href = `https://wa.me/923369442222?text=${encodeURIComponent(text)}`;
       }}
     >
       <div className={styles.formField}>

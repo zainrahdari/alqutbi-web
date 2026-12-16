@@ -71,7 +71,7 @@ export default async function HotelDetail({ params }) {
   const stars = '★'.repeat(hotel.stars);
   const imageUrl = getHotelImage(hotel);
   const whatsappMsg = `Assalamu Alaikum, I am interested in ${hotel.name} in ${hotel.city}. Please share availability and rates.`;
-  const whatsappUrl = `https://wa.me/923468073895?text=${encodeURIComponent(whatsappMsg)}`;
+  const whatsappUrl = `https://wa.me/923369442222?text=${encodeURIComponent(whatsappMsg)}`;
   const backLink = hotel.city === 'Makkah' ? '/makkah-hotels' : '/madinah-hotels';
   const holySite = hotel.city === 'Makkah' ? 'Masjid al-Haram' : 'Masjid an-Nabawi';
 
@@ -92,7 +92,7 @@ export default async function HotelDetail({ params }) {
       addressLocality: hotel.city,
       addressCountry: 'SA',
     },
-    telephone: '+923468073895',
+    telephone: '+923369442222',
     priceRange: '$$',
     amenityFeature: (hotel.amenities || []).map(a => ({
       '@type': 'LocationFeatureSpecification',

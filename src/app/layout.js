@@ -85,7 +85,7 @@ const jsonLdOrganization = {
   image: 'https://alqutbi.com/banner-makkah.jpg',
   description:
     'Licensed Umrah travel agency in Pakistan specializing in Makkah and Madinah hotel accommodations and tailored Umrah packages.',
-  telephone: '+923468073895',
+  telephone: '+923369442222',
   email: 'alqutbi95@gmail.com',
   priceRange: '$$',
   address: {
@@ -110,7 +110,7 @@ const jsonLdOrganization = {
     },
   ],
   sameAs: [
-    'https://wa.me/923468073895',
+    'https://wa.me/923369442222',
     'https://instagram.com',
     'https://facebook.com',
   ],

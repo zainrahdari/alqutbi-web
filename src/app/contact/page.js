@@ -5,7 +5,7 @@ import styles from './page.module.css';
 export const metadata = {
   title: 'Contact Al-Qutbi Travels | 24/7 Umrah Booking & Hotel Inquiries',
   description:
-    'Contact Al-Qutbi Travels for instant Makkah & Madinah hotel room availability, group rates, and customized Umrah packages. Direct WhatsApp: +92 346-8073895. Email: alqutbi95@gmail.com.',
+    'Contact Al-Qutbi Travels for instant Makkah & Madinah hotel room availability, group rates, and customized Umrah packages. Direct WhatsApp: +92 336-9442222. Email: alqutbi95@gmail.com.',
   keywords: [
     'contact Al-Qutbi Travels',
     'Umrah inquiry Pakistan',
@@ -48,7 +48,7 @@ const jsonLdContact = {
   mainEntity: {
     '@type': 'TravelAgency',
     name: 'Al-Qutbi Travels & Tours',
-    telephone: '+923468073895',
+    telephone: '+923369442222',
     email: 'alqutbi95@gmail.com',
     url: 'https://alqutbi.com',
   },
@@ -82,8 +82,8 @@ export default function Contact() {
               <div className={styles.details}>
                 <div className={styles.infoBlock}>
                   <div className={styles.infoLabel}>WhatsApp</div>
-                  <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.infoGold}>
-                    +92 346-8073895
+                  <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className={styles.infoGold}>
+                    +92 336-9442222
                   </a>
                 </div>
                 <div className={styles.infoBlock}>

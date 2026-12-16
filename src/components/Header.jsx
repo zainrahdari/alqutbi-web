@@ -48,7 +48,7 @@ export default function Header() {
             ))}
           </nav>
 
-          <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn}>
+          <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn}>
             <FaWhatsapp /> Enquire Now
           </a>
 
@@ -67,7 +67,7 @@ export default function Header() {
           {links.map(l => (
             <Link key={l.href} href={l.href} className={styles.overlayLink} onClick={() => setOpen(false)}>{l.label}</Link>
           ))}
-          <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn} style={{ marginTop: '16px' }}>
+          <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn} style={{ marginTop: '16px' }}>
             <FaWhatsapp /> Enquire Now
           </a>
         </div>

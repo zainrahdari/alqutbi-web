@@ -21,7 +21,7 @@ export default function Footer() {
           </div>
           <div>
             <div className={styles.colTitle}>Contact</div>
-            <p className={styles.contactLine}>WhatsApp: <span className={styles.contactGold}>+92 346-8073895</span></p>
+            <p className={styles.contactLine}>WhatsApp: <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className={styles.contactGold}>+92 336-9442222</a></p>
             <p className={styles.contactLine}>Email: alqutbi95@gmail.com</p>
             <p className={styles.contactLine}>Pakistan — Serving Worldwide</p>
           </div>
@@ -41,7 +41,7 @@ export default function Footer() {
         <div className={styles.bottom}>
           <span className={styles.copy}>© 2026 Al-Qutbi Travels. Licensed Travel Agency, Pakistan.</span>
           <div className={styles.socials}>
-            <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="WhatsApp"><FaWhatsapp /></a>
+            <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="WhatsApp"><FaWhatsapp /></a>
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="Instagram"><FaInstagram /></a>
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className={styles.socialIcon} aria-label="Facebook"><FaFacebook /></a>
           </div>

@@ -64,7 +64,7 @@ const jsonLdFaq = {
       name: 'How can I book a hotel or Umrah package with Al-Qutbi Travels?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'You can browse hotels directly on our website and click "Enquire" to chat instantly with our reservation specialists on WhatsApp (+92 346-8073895) for real-time room availability and best B2B rates.',
+        text: 'You can browse hotels directly on our website and click "Enquire" to chat instantly with our reservation specialists on WhatsApp (+92 336-9442222) for real-time room availability and best B2B rates.',
       },
     },
     {
@@ -125,7 +125,7 @@ export default function Home() {
           <p className={styles.heroSub}>Premium hotel access across the Holy Cities — curated for pilgrims, priced for agents.</p>
           <div className={styles.heroBtns}>
             <Link href="/makkah-hotels" className="btn-primary">View Hotels</Link>
-            <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className="btn-ghost">WhatsApp Us</a>
+            <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className="btn-ghost">WhatsApp Us</a>
           </div>
         </div>
         <div className={styles.scrollLine} />
@@ -188,7 +188,7 @@ export default function Home() {
         <ScrollFadeIn>
           <h2 className={styles.ctaTitle}>Begin Your Sacred Journey</h2>
           <p className={styles.ctaSub}>Contact us today for the best rates across both Holy Cities.</p>
-          <a href="https://wa.me/923468073895" target="_blank" rel="noopener noreferrer" className="btn-primary">Get in Touch</a>
+          <a href="https://wa.me/923369442222" target="_blank" rel="noopener noreferrer" className="btn-primary">Get in Touch</a>
         </ScrollFadeIn>
       </section>
     </>
